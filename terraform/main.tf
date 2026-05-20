@@ -9,8 +9,9 @@ resource "azurerm_virtual_network" "main" {
   address_space       = ["10.0.0.0/16"]
 
   tags = {
-    managed_by = "terraform"
-    project    = "azure-terraform-practice"
+    managed_by  = "terraform"
+    project     = "azure-terraform-practice"
+    environment = "practice"
   }
 }
 
