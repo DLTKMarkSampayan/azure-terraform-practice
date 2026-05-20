@@ -13,6 +13,10 @@ resource "azurerm_virtual_network" "main" {
     project     = "azure-terraform-practice"
     environment = "practice"
   }
+
+  lifecycle {
+    ignore_changes = [tags["tnt:support:level"]]
+  }
 }
 
 resource "azurerm_subnet" "default" {
